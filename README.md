@@ -47,6 +47,7 @@ Contributions are welcome. See the guidelines below to suggest a resource.
 ## Game Engineering
 
 - [GameDev Cheatsheet](https://gamedev-cheatsheet.com/) - A visual cheatsheet of game development concepts and techniques.
+- [xbox-codemode](https://github.com/0xBreadguy/xbox-codemode) - Local-first Code Mode MCP server that exposes Xbox GDK, the xbox CLI, Xbox docs, and 763 PlayFab APIs to agents through two tools (`search` and `execute`).
 
 ## Game Feel
 
